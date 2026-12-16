@@ -26,7 +26,10 @@ const ANALYZE_TARGETS = [
 ];
 
 export async function uploadData(safe, ID){
+  let trialCount = 0;
   safe.forEach((item) => {
+    trialCount += 1;
+    item.trial = trialCount;
     item.subjID = ID;
     item.correct = item.targetObject === item.chosenObject;
     item.analyze = ANALYZE_TARGETS.includes(item.targetObject);
