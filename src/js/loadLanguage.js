@@ -49,7 +49,8 @@ export async function loadLanguage(langCode) {
       { id: "goodbyeSeeYou", key: "goodbyeSeeYou" },
       { id: "goodbyeSignature", key: "goodbyeSignature", html: true },
       { id: "uploadMessage", key: "uploadMessage" },
-      { id: "rotateMessage", key: "rotateMessage" }
+      { id: "rotateMessage", key: "rotateMessage" },
+      { id: "audio-unlock-button", key: "unlockAudio" }
     ];
 
     // html: true keeps <strong>/<br> markup from the language file

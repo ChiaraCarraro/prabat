@@ -3,7 +3,7 @@
 "webcamquestion": "Möchten Sie die Videoaufnahme starten?",
 "yes": "Ja",
 "no": "Nein",
-"dataDisclaimer": "Die Daten werden nach Abschluss der Studie als .json-Datei (und, falls ausgewählt, das Video als .webm-Videodatei) auf Ihrem Gerät im Ordner Downloads gespeichert. Eine Kopie der Daten wird außerdem zur weiteren Analyse an unseren Server gesendet.",
+"dataDisclaimer": "Die Daten werden nach Abschluss der Studie als .csv-Datei (und, falls ausgewählt, das Video als .webm-Videodatei) auf Ihrem Gerät im Ordner Downloads gespeichert.",
 "imageDisclaimer": "Grafiken und Designelemente auf dieser Website enthalten Ressourcen von SVGRepo, Flaticon und Freepik, die unter der freien Lizenz mit erforderlicher Namensnennung verwendet werden. Einige Inhalte können bearbeitet oder angepasst worden sein",
 "startButton": "START",
 "continue": "WEITER",
@@ -24,10 +24,12 @@
     "images/ger/backgrounds/start_3_friends.svg",
     "images/ger/backgrounds/start_4.svg"
   ],
-  "goodbyeVideoText": "Wir hoffen, es hat Spaß gemacht... Hier finden Sie ein kurzes Abschiedsvideo von Ella:",
+  "goodbyeVideoText": "Wir hoffen, es hat Spaß gemacht...",
+  "playAgain": "Nochmal abspielen",
+  "unlockAudio": "Hier tippen, um den Ton zu aktivieren",
   "goodbyeContact": "Falls Sie Fragen oder Anmerkungen haben, wenden Sie sich bitte an diese E-Mail-Adresse:",
   "goodbyeSeeYou": "Wir freuen uns auf ein Wiedersehen!",
   "goodbyeSignature": "Herzliche Grüße und bis bald,<br><br>Ihr Forschungsteam der LüneLütten und der Leuphana Universität Lüneburg",
-  "uploadMessage": "Ihre Daten werden gerade hochgeladen. Das kann ein paar Minuten dauern. Bitte diese Seite nicht schließen..."
+  "uploadMessage": "Das kann ein paar Minuten dauern. Bitte diese Seite nicht schließen..."
 
 }

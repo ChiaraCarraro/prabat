@@ -2,7 +2,7 @@
   "webcamquestion": "Wĩenda kwambĩrĩria kũrekodi vidio?",
   "yes": "Ĩĩ",
   "no": "Aca",
-  "dataDisclaimer": "Rĩrĩa ũthuthuria ũyũ ũgathira, data nĩĩkũigwo thĩinĩ wa kĩndũ gĩaku, folda-inĩ ya Downloads, ta faili ya .json (na, korwo nĩwathuurire vidio, ta faili ya vidio ya .webm). Kopi ya data ĩyo nĩĩgatũmwo o na kũrĩ seva iitũ nĩguo ĩthuthurwo makĩria.",
+  "dataDisclaimer": "Rĩrĩa ũthuthuria ũyũ ũgathira, data nĩĩkũigwo thĩinĩ wa kĩndũ gĩaku, folda-inĩ ya Downloads, ta faili ya .csv (na, korwo nĩwathuurire vidio, ta faili ya vidio ya .webm).",
   "imageDisclaimer": "Mĩcoro na indo cia mũbango irĩ thĩinĩ wa website ĩno irĩ na indo kuuma SVGRepo, Flaticon na Freepik, iria itũmĩtwo na leseni ya mahinda maingĩ ĩrĩa ĩrendaga mwene wacio atajwo. Indo ingĩ no ikorwo nĩihindĩtwo kana ikagĩrĩrwo.",
   "startButton": "AMBĨRĨRIA",
   "continue": "THIĨ NA MBERE",
@@ -23,9 +23,11 @@
   "images/ki/backgrounds/start_3_friends.svg",
   "images/ki/backgrounds/start_4.svg"
   ],
-  "goodbyeVideoText": "Tũrĩ na wĩtĩkio atĩ nĩmũkenete... Haha nĩho mũngĩona vidio nguhĩ ya Ella ya kũmũthaga:",
+  "goodbyeVideoText": "Tũrĩ na wĩtĩkio atĩ nĩmũkenete...",
+  "playAgain": "Thikĩrĩria rĩngĩ",
+  "unlockAudio": "Minya haha nĩguo ũhingũre mũgambo",
   "goodbyeContact": "Korwo ũrĩ na ciũria kana maoni, tũmanĩra na ithuĩ na anwani ĩno ya email:",
   "goodbyeSeeYou": "Tũrĩ na gĩkeno gĩa kũmũona rĩngĩ!",
   "goodbyeSignature": "Mũkĩrĩrwo na thayũ, na tũgaonana rĩngĩ o narua,<br><br>Thiritũ yanyu ya ũthuthuria ya LüneLütten na Leuphana University Lüneburg",
-  "uploadMessage": "Data yaku nĩĩratũmwo rĩu. Ũndũ ũyũ no ũoe ndakĩka nini. Ndũkahinge page ĩno..."
+  "uploadMessage": "Ũndũ ũyũ no ũoe ndakĩka nini. Ndũkahinge page ĩno..."
 }
