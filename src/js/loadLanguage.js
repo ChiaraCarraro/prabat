@@ -39,7 +39,8 @@ export async function loadLanguage(langCode) {
       { id: "heading-fullscreen", key: "headingfullscreen" },
       { id: "enterPseudo", key: "enterPseudo" },
       { id: "noiseQuestion", key: "noiseQuestion" },
-      { id: "goodbye-message", key: "goodbyeMessage" }
+      { id: "goodbye-message", key: "goodbyeMessage" },
+      { id: "rotateMessage", key: "rotateMessage" }
     ];
 
     textElements.forEach(({ id, key }) => {
