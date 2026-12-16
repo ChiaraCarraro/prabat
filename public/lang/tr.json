@@ -4,7 +4,11 @@
   "webcamquestion": "Video kaydını başlatmak ister misiniz?",
   "yes": "Evet",
   "no": "Hayır",
+<<<<<<< Updated upstream
   "dataDisclaimer": "Çalışma tamamlandıktan sonra veriler .json dosyası olarak (ve seçildiğinde video .webm video dosyası olarak) cihazınızda İndirilenler klasörüne kaydedilecektir. Verilerin bir kopyası ayrıca daha fazla analiz için sunucumuza gönderilecektir.",
+=======
+  "dataDisclaimer": "Çalışma tamamlandıktan sonra veriler, cihazınızdaki İndirilenler (Downloads) klasörüne .csv dosyası olarak kaydedilir (ve seçilmişse video da .webm video dosyası olarak kaydedilir). Verilerin bir kopyası ayrıca ek analizler için sunucumuza gönderilir.",
+>>>>>>> Stashed changes
   "imageDisclaimer": "Bu web sitesindeki grafikler ve tasarım öğeleri, SVGRepo, Flaticon ve Freepik kaynaklarını içerir ve gerekli atıfta bulunulması koşuluyla ücretsiz lisans altında kullanılır. Bazı içerikler düzenlenmiş veya uyarlanmış olabilir",
   "startButton": "BAŞLAT",
   "continue": "DEVAM ET",

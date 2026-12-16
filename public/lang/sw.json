@@ -2,9 +2,15 @@
   "webcamquestion": "Je, ungependa kuanza kurekodi video?",
   "yes": "Ndiyo",
   "no": "Hapana",
+<<<<<<< Updated upstream
   "dataDisclaimer": "Baada ya kumaliza utafiti, data itahifadhiwa kwenye kifaa chako kama faili ya .json (na, ikiwa imechaguliwa, video kama faili ya .webm) kwenye folda ya downloads. Hakuna nakala nyinginezo zilizohifadhiwa mahali pengine.",
   "imageDisclaimer": "Picha na vitu vya muundo kwenye tovuti hii vinajumuisha rasilimali za SVGRepo, Flaticon na Freepik, ambazo zinatumiwa chini ya leseni ya bure na utoaji wa jina muhimu. Baadhi ya habari huenda ikawa imebadilishwa au kurekebishwa.",
   "startButton": "KUANZA",
+=======
+  "dataDisclaimer": "Baada ya kukamilisha utafiti, data itahifadhiwa kwenye kifaa chako katika folda ya Vipakuliwa kama faili la .csv (na ikiwa umechagua kurekodi video, video itahifadhiwa kama faili la .webm). Nakala ya data pia itatumwa kwenye seva yetu kwa ajili ya uchambuzi zaidi.",
+  "imageDisclaimer": "Michoro na vipengele vya muundo kwenye tovuti hii vina nyenzo kutoka SVGRepo, Flaticon na Freepik, ambazo zinatumiwa chini ya leseni ya bure inayohitaji kutaja chanzo. Baadhi ya nyenzo zinaweza kuwa zimehaririwa au kubadilishwa.",
+  "startButton": "ANZA",
+>>>>>>> Stashed changes
   "continue": "ENDELEA",
   "theGame": "Mchezo",
   "descriptionGame": "Katika mchezo ufuatao, utaona msichana na vitu vitatu kila wakati. Kwa kila picha, msichana anauliza mtoto achague moja ya picha hizo kwa njia ya sentensi.",
