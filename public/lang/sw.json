@@ -2,7 +2,7 @@
   "webcamquestion": "Je, ungependa kuanza kurekodi video?",
   "yes": "Ndiyo",
   "no": "Hapana",
-  "dataDisclaimer": "Baada ya kukamilisha utafiti, data itahifadhiwa kwenye kifaa chako katika folda ya Vipakuliwa kama faili la .json (na ikiwa umechagua kurekodi video, video itahifadhiwa kama faili la .webm). Nakala ya data pia itatumwa kwenye seva yetu kwa ajili ya uchambuzi zaidi.",
+  "dataDisclaimer": "Baada ya kukamilisha utafiti, data itahifadhiwa kwenye kifaa chako katika folda ya Vipakuliwa kama faili la .csv (na ikiwa umechagua kurekodi video, video itahifadhiwa kama faili la .webm). Nakala ya data pia itatumwa kwenye seva yetu kwa ajili ya uchambuzi zaidi.",
   "imageDisclaimer": "Michoro na vipengele vya muundo kwenye tovuti hii vina nyenzo kutoka SVGRepo, Flaticon na Freepik, ambazo zinatumiwa chini ya leseni ya bure inayohitaji kutaja chanzo. Baadhi ya nyenzo zinaweza kuwa zimehaririwa au kubadilishwa.",
   "startButton": "ANZA",
   "continue": "ENDELEA",
