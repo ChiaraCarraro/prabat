@@ -1,30 +1,4 @@
 {
-<<<<<<< Updated upstream
-
-"webcamquestion": "No wende kwambĩrĩria gũthondeka video?",
-"yes": "Ĩĩ",
-"no": "Aca",
-"dataDisclaimer": "Thutha wa gũthondeka ũhoro ũcio nĩ ũigagwo thĩinĩ wa foldari ya maũndũ marĩa mekũrutwo ta .json (na, angĩkorũo nĩ ũthuurĩte, video ta .webm) thĩinĩ wa gũtirĩ maũndũ. Gũtirĩ mbica ĩngĩ ĩigagwo handũ hangĩ kũrĩa mũno ũcio.",
-"imageDisclaimer": "Mĩhianano na indo cia gũthondeka thĩinĩ wa website ĩno nĩ hamwe na indo cia SVGRepo, Flaticon na Freepik, iria ihũthagĩrwo rungu rwa marũa ma ũtuĩria na kũheana marĩĩtwa. Maũndũ mamwe no makorũo macenjetio",
-"startButton": "KWAMBĨRĨRIA",
-"continue": "Gũthiĩ na mbere",
-"theGame": "Mũtambo",
-"descriptionsGame": "Gĩcunjĩ-inĩ kĩrĩa kĩrũmĩrĩire, hĩndĩ ciothe nĩ ũkoona mũirĩtu na indo ithatũ. Nĩ ũndũ wa mbica o ĩmwe, kairĩtu kau nĩ gatũmaga gakũũrie kamwana kau kahũthĩre ciugo gũthuura ĩmwe ya mbica icio",
-"instructionsGame": "No ũhihinye mũgambo rĩngĩ na njĩra ya kũhihinyanĩria kĩmenyithia kĩa thiomi. Mwana waku angĩthuura mbica ĩmwe, hũra 'CONTINUE' nĩguo ũthiĩ na mbere na mũbira ũcio. Rĩu hũra 'NEXT' nĩguo wone ũrĩa ũngĩka",
-"letsgo": "Rekei tũthiĩ!",
-"headingfullscreen": "Thondeka ũhoro mũno nĩguo wakuhe. \n\nNĩ ũndũ wa mbica mwana waku akĩrĩa mũno kana akĩgũcooka, no ũgĩkorea ũhoro mũno ũcio. FINISH INSTRUCTIONS",
-"noiseQuestion": "No wĩrĩa ũgĩcokia ũhoro mũno wa gũtũma? \n\nĨĩ! Nĩ ũtacokia, hũra kĩmenyithia kĩa thiomi kũhihinyanĩria thimũ yaku. \n\n Rĩu hũra 'NEXT' nĩguo wone mũbira ũcio.", 
-"rotateMessage": "Garũra kĩndũ gĩaku gĩkorwo kĩrĩ mũhari-inĩ wa ũrĩa mũraihu.",
-
-"introImages": [
-    "images/ki/backgrounds/start_1_waving.svg",
-    "images/ki/backgrounds/start_1.svg",
-    "images/ki/backgrounds/start_2_house.svg",
-    "images/ki/backgrounds/start_3_parents.svg",
-    "images/ki/backgrounds/start_3_friends.svg",
-    "images/ki/backgrounds/start_4.svg"
-  ]
-=======
   "webcamquestion": "Wĩenda kwambĩrĩria kũrekodi vidio?",
   "yes": "Ĩĩ",
   "no": "Aca",
@@ -54,5 +28,4 @@
   "goodbyeSeeYou": "Tũrĩ na gĩkeno gĩa kũmũona rĩngĩ!",
   "goodbyeSignature": "Mũkĩrĩrwo na thayũ, na tũgaonana rĩngĩ o narua,<br><br>Thiritũ yanyu ya ũthuthuria ya LüneLütten na Leuphana University Lüneburg",
   "uploadMessage": "Data yaku nĩĩratũmwo rĩu. Ũndũ ũyũ no ũoe ndakĩka nini. Ndũkahinge page ĩno..."
->>>>>>> Stashed changes
 }
