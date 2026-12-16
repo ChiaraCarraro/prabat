@@ -1,3 +1,4 @@
+import { ITEM_NAMES } from "./itemNames.js";
 // ---------------------------------------------------------------------------------------------------------------------
 // FUNCTION FOR DOWNLOADING DATA LOCALLY; WITH BLOB
 // ---------------------------------------------------------------------------------------------------------------------
@@ -25,10 +26,14 @@ const ANALYZE_TARGETS = [
 ];
 
 export async function uploadData(safe, ID){
+  let trialCount = 0;
   safe.forEach((item) => {
+    trialCount += 1;
+    item.trial = trialCount;
     item.subjID = ID;
     item.correct = item.targetObject === item.chosenObject;
     item.analyze = ANALYZE_TARGETS.includes(item.targetObject);
+    item.itemName = ITEM_NAMES[item.targetObject] ?? "";
   });
 
   // convert object into CSV string
@@ -36,6 +41,7 @@ export async function uploadData(safe, ID){
     'subjID',
     'trial',
     'targetObject',
+    'itemName',
     'chosenObject',
     'chosenPosition',
     'chosenCategory',
@@ -52,6 +58,7 @@ export async function uploadData(safe, ID){
     'id',
     'trial',
     'targetObject',
+    'ItemName',
     'chosenObject',
     'chosen_position',
     'chosenCategory',
