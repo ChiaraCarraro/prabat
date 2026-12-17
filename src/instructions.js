@@ -35,7 +35,7 @@ studyChoices.webcam = (studyChoices?.webcam=="true").toString();
 const button = document.getElementById("instructions-button");
 
 // Get language from URL
-const lang = "en"; // English-only branch
+const lang = "ch"; // Swiss German-only branch
   
 // Load localized text/images
 (async () => {
@@ -65,7 +65,7 @@ applyLocalizedImagePaths(lang);
 
 studyChoices.ID = studyChoices?.ID ?? "testID";
 studyChoices.webcam = studyChoices?.webcam ?? false;
-studyChoices.lang = "en";
+studyChoices.lang = "ch";
 
 // On continue, forward to prabat.html with language in URL
 const handleContinueClick = (event) => {

@@ -29,7 +29,7 @@ if (storedChoices) {
 } else {
   console.error("No data found in local storage");
 }
-const lang = studyChoices?.lang || "en"; // fallback: English
+const lang = studyChoices?.lang || "ch"; // fallback: Swiss German
 
 
 

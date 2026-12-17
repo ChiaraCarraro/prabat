@@ -10,7 +10,7 @@ if (storedChoices) {
   console.error("No data found in local storage");
 }
 
-const lang = studyChoices?.lang ?? "en";
+const lang = studyChoices?.lang ?? "ch";
 
 (async () => {
   await loadLanguage(lang);

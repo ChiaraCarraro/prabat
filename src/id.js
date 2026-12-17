@@ -52,7 +52,7 @@ button.addEventListener("click", (event) => {
   }
 
   const webcam = getWebcamValue();
-  const lang  = "en"; // English-only branch
+  const lang  = "ch"; // Swiss German-only branch
 
   localStorage.setItem("storedChoices", JSON.stringify({ ID: subjID, webcam: webcam, lang: lang }));
   window.location.href = `./instructions.html`;
@@ -60,7 +60,7 @@ button.addEventListener("click", (event) => {
 
 // Init
 (async () => {
-  const lang = "en"; // English-only branch
+  const lang = "ch"; // Swiss German-only branch
   setButtonState(button, false);     // start disabled
 
   await loadLanguage(lang);          // localization may re-render the form
